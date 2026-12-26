@@ -1,0 +1,22 @@
+Apex Horizon Academy — Official Student Prospectus (2026–2027)
+
+1. About Apex Horizon Academy and Campus Location
+Apex Horizon Academy is an intensive technology and analytics training institute located at 214 Vidya Bhavan Lane, Shivajinagar, Pune. Established in 2019, the academy specialises in small-cohort practical instruction with a strict cap of 24 learners per classroom. Every student receives dedicated desk power, high-speed campus Wi-Fi, and access to the 40-seat GPU practice lab from 8:00 AM to 8:00 PM Monday through Saturday. The campus reception desk operates between 9:00 AM and 6:30 PM on working days and handles admissions, identity cards, and document verification.
+
+2. Flagship Programmes and Monthly Tuition Structure
+The academy offers three career-focused programmes designed for college students and working professionals. The Data Science Bootcamp runs for 16 weeks at a monthly tuition fee of Rs 7,000, covering Python analytics, machine learning, and model evaluation. Python Foundation runs for 8 weeks at Rs 6,000 per month and builds core programming, data structures, and automation skills. The GenAI and LangChain Lab spans 10 weeks at Rs 7,400 monthly and teaches prompt engineering, tool agents, and retrieval pipelines. A one-time non-refundable admission and lab kit fee of Rs 1,250 applies to every new enrolment.
+
+3. Sibling, Multi-Month, and Early-Bird Discounts
+Families enrolling more than one learner simultaneously qualify for a 10 percent sibling tuition discount on monthly fees. Students who pay for 3 or more consecutive months upfront receive an additional 5 percent duration discount, meaning eligible learners paying for three months with a sibling enrolled receive a combined 15 percent tuition reduction applied once to the gross fee. Early-bird applicants completing registration at least 21 days before cohort orientation receive complimentary printed workbooks worth Rs 950. Discounts cannot be combined with corporate sponsorship vouchers.
+
+4. Batch Timings and Schedule Flexibility
+To support both college learners and working engineers, Apex Horizon Academy runs three structured batch schedules each week. The Morning Batch meets Monday through Friday from 7:30 AM to 9:30 AM. The Afternoon Batch meets Monday through Friday from 2:00 PM to 4:00 PM. The Evening Batch meets Monday through Saturday from 6:30 PM to 8:30 PM. Learners may request a single permanent batch transfer within the first 10 calendar days of joining by submitting a signed transfer slip at the reception counter, subject to open seats.
+
+5. Attendance, Assessments, and Certification Criteria
+Students must maintain at least 85 percent attendance across instructor-led sessions and submit 80 percent of weekly coding assignments to qualify for the final graduation certificate. Biometric check-in closes 12 minutes after the scheduled batch start time. Every alternate Saturday at 10:00 AM features a 90-minute proctored practical assessment carrying 100 marks, and scores are posted to the student portal within 72 hours. Learners scoring below 50 marks on two consecutive assessments attend a mandatory one-on-one mentoring clinic on Tuesday afternoon.
+
+6. Doubt Clinics and Holiday Calendar
+Dedicated instructor-led Doubt Clinics operate every Wednesday and Friday from 4:15 PM to 5:45 PM in Lab 202. Online learners may also join the Sunday Evening Revision Clinic from 5:00 PM to 6:15 PM via the cohort portal link. The institute observes scheduled academic closures on 26 January for Republic Day, 15 August for Independence Day, 2 October for Gandhi Jayanti, a five-day Diwali break from 19 October to 23 October, and 25 December for Christmas. Unscheduled heavy-rain closures convert automatically into live online lectures at the same batch hour.
+
+7. Withdrawal and Fee Refund Policy
+Students who submit a written withdrawal request within 7 calendar days of their first attended lecture receive an 80 percent refund of paid tuition fees, excluding the Rs 1,250 non-refundable admission and lab kit fee. Withdrawals requested between day 8 and day 14 qualify for a 45 percent tuition refund. No tuition refund is issued after 14 calendar days from the first attended class under any circumstances. Approved refunds are transferred exclusively via NEFT to the student's registered bank account within 12 working days after returning the campus identity badge.

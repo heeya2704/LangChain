@@ -1,0 +1,18 @@
+=== Session 3 - Task 2: Helpdesk First Run (3 Questions) ===
+
+You: Which courses do you offer and what are their fees?
+Bot: **Apex Horizon Academy – Courses & Fees**
+
+| Course | Fee (INR) | Duration |
+|--------|-----------|----------|
+| Data Science Bootcamp | **28,000** | 16 weeks |
+| Python Foundation | **12,000** | 8 weeks |
+| GenAI & LangChain Lab | **18,500** | 10 weeks |
+
+Feel free to ask if you’d like more details about any of the programs, batch timings, or enrollment steps! (0.9 s)
+
+You: What are your evening batch timings?
+Bot: Our evening batch runs from **6:30 PM to 8:30 PM**, Monday through Saturday. (0.5 s)
+
+You: How long is the GenAI & LangChain Lab course?
+Bot: The **GenAI & LangChain Lab** course runs for **10 weeks**. (0.4 s)

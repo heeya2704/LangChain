@@ -1,0 +1,9 @@
+question,top_chunk_ids,expected_chunk_id,hit_in_top3
+Where is Apex Horizon Academy located and what is the maximum classroom cohort cap?,"chunk_002, chunk_001, chunk_000",chunk_002,Y
+What is the one-time non-refundable admission and lab kit fee?,"chunk_008, chunk_025, chunk_011",chunk_008,Y
+What combined discount applies for 3 months upfront with a sibling enrolled?,"chunk_010, chunk_009, chunk_011",chunk_011,Y
+What are the timings for the Evening Batch?,"chunk_013, chunk_015, chunk_014",chunk_015,Y
+How many minutes after batch start does biometric check-in close?,"chunk_017, chunk_015, chunk_013",chunk_017,Y
+Where and when do the Wednesday and Friday Doubt Clinics take place?,"chunk_020, chunk_021, chunk_019",chunk_021,Y
+What are the dates for the five-day Diwali break?,"chunk_022, chunk_020, chunk_015",chunk_022,Y
+What percentage tuition refund is given if a student withdraws between day 8 and day 14?,"chunk_025, chunk_026, chunk_024",chunk_025,Y

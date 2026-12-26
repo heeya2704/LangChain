@@ -1,0 +1,11 @@
+question,answer,retrieved_chunk_ids
+Where is Apex Horizon Academy located and what is the maximum classroom cohort cap?,"Apex Horizon Academy is located at 214 Vidya Bhavan Lane, Shivajinagar, Pune, and the maximum classroom cohort cap is 24 learners.","chunk_002, chunk_001, chunk_000"
+What is the one-time non-refundable admission and lab kit fee?,"The one-time non-refundable admission and lab kit fee is Rs 1,250.","chunk_008, chunk_025, chunk_011"
+What combined discount applies for 3 months upfront with a sibling enrolled?,A combined 15 percent tuition reduction applies for learners paying for three months upfront with a sibling enrolled.,"chunk_010, chunk_009, chunk_011"
+What are the timings for the Evening Batch?,The Evening Batch meets Monday through Saturday from 6:30 PM to 8:30 PM.,"chunk_013, chunk_015, chunk_014"
+How many minutes after batch start does biometric check-in close?,Biometric check-in closes 12 minutes after the scheduled batch start time.,"chunk_017, chunk_015, chunk_013"
+Where and when do the Wednesday and Friday Doubt Clinics take place?,The Wednesday and Friday Doubt Clinics take place in Lab 202 from 4:15 PM to 5:45 PM.,"chunk_020, chunk_021, chunk_019"
+What are the dates for the five-day Diwali break?,The five-day Diwali break is scheduled from 19 October to 23 October.,"chunk_022, chunk_020, chunk_015"
+What percentage tuition refund is given if a student withdraws between day 8 and day 14?,A student who withdraws between day 8 and day 14 qualifies for a 45 percent tuition refund.,"chunk_025, chunk_026, chunk_024"
+Does Apex Horizon Academy provide on-campus hostel accommodation?,Please call the office.,"chunk_001, chunk_002, chunk_000"
+What is the monthly price of lunch meals in the academy canteen?,Please call the office.,"chunk_005, chunk_011, chunk_009"

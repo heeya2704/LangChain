@@ -1,0 +1,49 @@
+[Friendly] Narmada Sharbati Atta:
+Write a Friendly shelf description of at most 20 words for an Indian kirana store product.
+Product: Narmada Sharbati Atta | Price: Rs 245 | Pack Size: 5 kg
+Return only the shelf description.
+
+[Friendly] Kaveri Cold-Pressed Groundnut Oil:
+Write a Friendly shelf description of at most 20 words for an Indian kirana store product.
+Product: Kaveri Cold-Pressed Groundnut Oil | Price: Rs 290 | Pack Size: 1 litre
+Return only the shelf description.
+
+[Friendly] Deccan Heritage Poha:
+Write a Friendly shelf description of at most 20 words for an Indian kirana store product.
+Product: Deccan Heritage Poha | Price: Rs 64 | Pack Size: 500 g
+Return only the shelf description.
+
+[Friendly] Vindhya Forest Wild Honey:
+Write a Friendly shelf description of at most 20 words for an Indian kirana store product.
+Product: Vindhya Forest Wild Honey | Price: Rs 320 | Pack Size: 250 g
+Return only the shelf description.
+
+[Friendly] Satpura Spiced Masala Chai:
+Write a Friendly shelf description of at most 20 words for an Indian kirana store product.
+Product: Satpura Spiced Masala Chai | Price: Rs 155 | Pack Size: 250 g
+Return only the shelf description.
+
+[Formal] Narmada Sharbati Atta:
+Write a Formal shelf description of at most 20 words for an Indian kirana store product.
+Product: Narmada Sharbati Atta | Price: Rs 245 | Pack Size: 5 kg
+Return only the shelf description.
+
+[Formal] Kaveri Cold-Pressed Groundnut Oil:
+Write a Formal shelf description of at most 20 words for an Indian kirana store product.
+Product: Kaveri Cold-Pressed Groundnut Oil | Price: Rs 290 | Pack Size: 1 litre
+Return only the shelf description.
+
+[Formal] Deccan Heritage Poha:
+Write a Formal shelf description of at most 20 words for an Indian kirana store product.
+Product: Deccan Heritage Poha | Price: Rs 64 | Pack Size: 500 g
+Return only the shelf description.
+
+[Formal] Vindhya Forest Wild Honey:
+Write a Formal shelf description of at most 20 words for an Indian kirana store product.
+Product: Vindhya Forest Wild Honey | Price: Rs 320 | Pack Size: 250 g
+Return only the shelf description.
+
+[Formal] Satpura Spiced Masala Chai:
+Write a Formal shelf description of at most 20 words for an Indian kirana store product.
+Product: Satpura Spiced Masala Chai | Price: Rs 155 | Pack Size: 250 g
+Return only the shelf description.

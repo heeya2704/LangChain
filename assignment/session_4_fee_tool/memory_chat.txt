@@ -1,0 +1,17 @@
+=== Session 4 - Task 1: 4-Turn Windowed Memory Chat (Last 6 Messages) ===
+
+Turn 1 User: Which courses do you offer?
+Turn 1 Bot:  Apex Horizon Academy offers the following courses:
+
+*   **Data Science Bootcamp** (16 weeks)
+*   **Python Foundation** (8 weeks)
+*   **GenAI & LangChain Lab** (10 weeks)
+
+Turn 2 User: Tell me about the Python Foundation morning batch timings.
+Turn 2 Bot:  The morning batch at Apex Horizon Academy runs from **7:30 AM to 9:30 AM (Mon-Fri)**.
+
+Turn 3 User: What about the evening batch?
+Turn 3 Bot:  The evening batch runs from **6:30 PM to 8:30 PM (Mon-Sat)**.
+
+Turn 4 User: And its fee?
+Turn 4 Bot:  The monthly fee for the **Python Foundation** course is **₹6,000**.

@@ -1,0 +1,16 @@
+=== Gulmohar Greens Cooperative Housing Society — Direct Tool Tests ===
+
+--- maintenance_calculator (3 direct inputs) ---
+Calc Test 1: {'operation': 'multiply', 'a': 40, 'b': 1500} -> 60000
+Calc Test 2: {'operation': 'add', 'a': 2400, 'b': 1850} -> 4250
+Calc Test 3: {'operation': 'multiply', 'a': 18, 'b': 650} -> 11700
+
+--- rule_lookup (3 direct inputs) ---
+Rule Test 1 (keyword='parking'):
+[Parking] Resident vehicles must carry a society sticker in allotted covered slots; visitor parking is limited to 4 hours near Gate 2.
+
+Rule Test 2 (keyword='water'):
+[Water] Municipal water supply runs daily from 6:30 AM to 9:30 AM and 6:00 PM to 8:30 PM; borewell backup activates automatically on low tank levels.
+
+Rule Test 3 (keyword='visitors'):
+[Visitors] All visitors and delivery riders must register at the Gate 1 MyGate kiosk with flat verification and exit before 11:00 PM unless pre-approved.

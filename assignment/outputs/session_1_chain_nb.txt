@@ -1,0 +1,43 @@
+=== Executed C:\Users\heeya\OneDrive\Documents\TOPS\LangChain\assignment\session_1_kirana\kirana_chain.ipynb ===
+Formatted 10 prompts (no model called) -> prompt_preview.txt
+[Friendly] Narmada Sharbati Atta -> Narmada Sharbati Atta – 5kg, Rs 245. Fresh, high‑quality wheat flour for perfect breads.
+[Friendly] Kaveri Cold-Pressed Groundnut Oil -> Kaveri Cold-Pressed Groundnut Oil – 1L, Rs 290. Fresh, healthy, perfect for cooking!
+[Friendly] Deccan Heritage Poha -> Taste Deccan Heritage Poha – 500g, Rs 64. Quick, tasty breakfast delight!
+[Friendly] Vindhya Forest Wild Honey -> Pure Vindhya Forest Wild Honey – 250g, Rs 320. Sweet, natural, perfect for tea and health.
+[Friendly] Satpura Spiced Masala Chai -> Enjoy Satpura Spiced Masala Chai – 250g, Rs 155. Warm, aromatic comfort in every sip!
+[Formal] Narmada Sharbati Atta -> Narmada Sharbati Atta – 5 kg, Rs 245
+[Formal] Kaveri Cold-Pressed Groundnut Oil -> Kaveri Cold-Pressed Groundnut Oil – 1 Litre, Rs 290. Pure, antioxidant-rich, ideal for cooking.
+[Formal] Deccan Heritage Poha -> Deccan Heritage Poha – 500 g, Rs 64. Authentic, fluffy, ready‑to‑cook breakfast delight.
+[Formal] Vindhya Forest Wild Honey -> Vindhya Forest Wild Honey – 250g, Rs 320. Pure, natural, antioxidant‑rich, perfect for sweetening and health.
+[Formal] Satpura Spiced Masala Chai -> Satpura Spiced Masala Chai – 250 g, Rs 155. Authentic Indian tea blend, aromatic spices, ready to brew.
+Saved chain_outputs.txt
+Descriptions <= 20 words: 8 / 8
+                        product_name  \
+0              Narmada Sharbati Atta   
+1  Kaveri Cold-Pressed Groundnut Oil   
+2               Deccan Heritage Poha   
+3          Vindhya Forest Wild Honey   
+4         Satpura Spiced Masala Chai   
+5            Malwa Roasted Moong Dal   
+6               Konkan Kokum Sharbat   
+7       Ganga Organic Jaggery Powder   
+
+                                         description  \
+0  Pure, high-quality Sharbati atta, perfect for ...   
+1  Pure, cold-pressed Kaveri groundnut oil—rich f...   
+2  Delicious Deccan Heritage Poha, 500g, perfect ...   
+3  Pure, wild forest honey from Vindhya—rich, gol...   
+4  Warm, aromatic Satpura Spiced Masala Chai—rich...   
+5  Savor Malwa Roasted Moong Dal – aromatic, prot...   
+6  Refreshing Konkan Kokum Sharbat: 750ml of tang...   
+7  Sweet, pure Ganga Organic Jaggery Powder—natur...   
+
+                                         shelf_label  description_word_count  
+0  Narmada Sharbati Atta (5 kg)   | Rs 245   | Ta...                      15  
+1  Kaveri Cold-Pressed Groundnut Oil – 1 Litre   ...                      15  
+2  Deccan Heritage Poha – 500g Pack   | Rs 64   |...                      17  
+3  Vindhya Forest Wild Honey (250g)   | Rs 320   ...                      14  
+4  Satpura Spiced Masala Chai (250 g)   | Rs 155 ...                      13  
+5  Malwa Roasted Moong Dal (500g)   | Rs 95   | A...                      16  
+6  Konkan Kokum Sharbat (750 ml)   | Rs 180   | T...                      14  
+7  Ganga Organic Jaggery Powder (500g)   | Rs 88 ...                      17

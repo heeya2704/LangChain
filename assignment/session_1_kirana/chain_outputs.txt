@@ -1,0 +1,31 @@
+=== TONE: Friendly ===
+Input: {'product_name': 'Narmada Sharbati Atta', 'price_inr': 245, 'pack_size': '5 kg', 'tone': 'Friendly'}
+Output: Narmada Sharbati Atta – 5kg, Rs 245. Fresh, high‑quality wheat flour for perfect breads.
+
+Input: {'product_name': 'Kaveri Cold-Pressed Groundnut Oil', 'price_inr': 290, 'pack_size': '1 litre', 'tone': 'Friendly'}
+Output: Kaveri Cold-Pressed Groundnut Oil – 1L, Rs 290. Fresh, healthy, perfect for cooking!
+
+Input: {'product_name': 'Deccan Heritage Poha', 'price_inr': 64, 'pack_size': '500 g', 'tone': 'Friendly'}
+Output: Taste Deccan Heritage Poha – 500g, Rs 64. Quick, tasty breakfast delight!
+
+Input: {'product_name': 'Vindhya Forest Wild Honey', 'price_inr': 320, 'pack_size': '250 g', 'tone': 'Friendly'}
+Output: Pure Vindhya Forest Wild Honey – 250g, Rs 320. Sweet, natural, perfect for tea and health.
+
+Input: {'product_name': 'Satpura Spiced Masala Chai', 'price_inr': 155, 'pack_size': '250 g', 'tone': 'Friendly'}
+Output: Enjoy Satpura Spiced Masala Chai – 250g, Rs 155. Warm, aromatic comfort in every sip!
+
+=== TONE: Formal ===
+Input: {'product_name': 'Narmada Sharbati Atta', 'price_inr': 245, 'pack_size': '5 kg', 'tone': 'Formal'}
+Output: Narmada Sharbati Atta – 5 kg, Rs 245
+
+Input: {'product_name': 'Kaveri Cold-Pressed Groundnut Oil', 'price_inr': 290, 'pack_size': '1 litre', 'tone': 'Formal'}
+Output: Kaveri Cold-Pressed Groundnut Oil – 1 Litre, Rs 290. Pure, antioxidant-rich, ideal for cooking.
+
+Input: {'product_name': 'Deccan Heritage Poha', 'price_inr': 64, 'pack_size': '500 g', 'tone': 'Formal'}
+Output: Deccan Heritage Poha – 500 g, Rs 64. Authentic, fluffy, ready‑to‑cook breakfast delight.
+
+Input: {'product_name': 'Vindhya Forest Wild Honey', 'price_inr': 320, 'pack_size': '250 g', 'tone': 'Formal'}
+Output: Vindhya Forest Wild Honey – 250g, Rs 320. Pure, natural, antioxidant‑rich, perfect for sweetening and health.
+
+Input: {'product_name': 'Satpura Spiced Masala Chai', 'price_inr': 155, 'pack_size': '250 g', 'tone': 'Formal'}
+Output: Satpura Spiced Masala Chai – 250 g, Rs 155. Authentic Indian tea blend, aromatic spices, ready to brew.

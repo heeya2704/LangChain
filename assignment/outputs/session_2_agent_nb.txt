@@ -1,0 +1,38 @@
+=== Executed C:\Users\heeya\OneDrive\Documents\TOPS\LangChain\assignment\session_2_society\society_agent.ipynb ===
+Q: What are the total maintenance dues for 24 flats at Rs 1500 each?
+  Expected: maintenance_calculator | Chosen: maintenance_calculator | Match: True
+  Ans: The total maintenance dues for 24 flats at Rs 1,500 each amount to **Rs 36,000**.
+Q: Add Rs 2400 water bill and Rs 1850 lift maintenance charge.
+  Expected: maintenance_calculator | Chosen: maintenance_calculator | Match: True
+  Ans: The total amount is Rs 4,250.
+Q: Multiply 18 parking slots by Rs 650 per slot.
+  Expected: maintenance_calculator | Chosen: maintenance_calculator | Match: True
+  Ans: The total cost for 18 parking slots at Rs 650 each is **Rs 11,700**.
+Q: What is the society rule on visitor parking?
+  Expected: rule_lookup | Chosen: rule_lookup | Match: True
+  Ans: **Visitor parking rule:**  
+Resident vehicles must carry a society sticker in allotted covered slots; visitor parking is limited to 4 hours near Gate 2.
+Q: What are the daily municipal water supply timings?
+  Expected: rule_lookup | Chosen: rule_lookup | Match: True
+  Ans: The municipal water supply runs daily from **6:30 AM to 9:30 AM** and again from **6:00 PM to 8:30 PM**. The borewell backup activates automatically when the tank levels drop low.
+Q: Say hello and briefly name two responsibilities of a housing society committee.
+  Expected: none | Chosen: none | Match: True
+  Ans: Hello!  
+A housing society committee typically handles responsibilities such as:  
+1. **Maintenance and upkeep** – overseeing repairs, landscaping, and common area maintenance.  
+2. **Financial management** – collecting dues, budgeting, and managing the society’s finances.
+
+Right tool chosen: 6 / 6
+Turn 1 User:  Calculate the total maintenance dues for 40 flats at Rs 1500 each.
+Turn 1 Agent: The total maintenance dues for 40 flats at ₹1,500 each amount to **₹60,000**.
+Turn 2 User:  What if the rate becomes 1800?
+Turn 2 Agent: If the rate rises to ₹1,800 per flat, the total maintenance dues for 40 flats would be **₹72,000**.
+Turn 3 User:  What is the society rule on parking?
+Turn 3 Agent: **Parking Rule (Gulmohar Greens Cooperative Housing Society)**  
+
+- **Resident Vehicles:** Must display a society‑issued parking sticker in the allotted covered parking slots.  
+- **Visitor Parking:** Limited to a maximum of 4 hours and is only permitted near Gate 2.
+Turn 4 User:  Repeat the first total.
+Turn 4 Agent: The first total you asked for was **₹60,000** (40 flats × ₹1,500 each).
+
+Last answer contains 60000 (without commas): True

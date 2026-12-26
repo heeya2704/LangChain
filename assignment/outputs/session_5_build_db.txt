@@ -1,0 +1,6 @@
+Prospectus word count: 666 words
+Stored 28 chunks in 'prospectus_chunks' at C:\Users\heeya\OneDrive\Documents\TOPS\LangChain\assignment\session_5_rag_app\chroma_store
+
+Retrieval Check Hit Count: 8 / 8
+No misses — all 8 expected chunks retrieved in Top 3.
+Saved C:\Users\heeya\OneDrive\Documents\TOPS\LangChain\assignment\session_5_rag_app\retrieval_check.csv

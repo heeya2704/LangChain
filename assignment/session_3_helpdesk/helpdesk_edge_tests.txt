@@ -1,0 +1,16 @@
+=== Session 3 - Task 4: Helpdesk Edge-Case Tests ===
+
+[Edge 1: Empty string] Input: ''
+Bot: Please enter a non-empty question. (0.0 s)
+
+[Edge 2: Whitespace only] Input: '     '
+Bot: Please enter a non-empty question. (0.0 s)
+
+[Edge 3: Over 300 characters] Input: 'Please tell me all details about your courses Please tell me all details abou...'
+Bot: Your question is 367 characters; please keep it within 300 characters. (0.0 s)
+
+[Edge 4: Invalid API key / model error] Input: 'What is the fee for Python Foundation?'
+Bot: Sorry, I could not reach the model right now (AuthenticationError). Please call the office or try again later. (0.1 s)
+
+[Edge 5: Valid normal query] Input: 'When is the morning batch?'
+Bot: The morning batch runs from 7:30 AM to 9:30 AM, Monday to Friday. Happy to help! (6.6 s)

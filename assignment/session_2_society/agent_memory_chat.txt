@@ -1,0 +1,16 @@
+=== Gulmohar Greens Cooperative Housing Society — 4-Turn Agent Memory Chat ===
+
+Turn 1 User:  Calculate the total maintenance dues for 40 flats at Rs 1500 each.
+Turn 1 Agent: The total maintenance dues for 40 flats at ₹1,500 each amount to **₹60,000**.
+
+Turn 2 User:  What if the rate becomes 1800?
+Turn 2 Agent: If the rate rises to ₹1,800 per flat, the total maintenance dues for 40 flats would be **₹72,000**.
+
+Turn 3 User:  What is the society rule on parking?
+Turn 3 Agent: **Parking Rule (Gulmohar Greens Cooperative Housing Society)**  
+
+- **Resident Vehicles:** Must display a society‑issued parking sticker in the allotted covered parking slots.  
+- **Visitor Parking:** Limited to a maximum of 4 hours and is only permitted near Gate 2.
+
+Turn 4 User:  Repeat the first total.
+Turn 4 Agent: The first total you asked for was **₹60,000** (40 flats × ₹1,500 each).

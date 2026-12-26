@@ -1,0 +1,12 @@
+All 5 calculate_fee assert tests PASSED.
+Saved memory_chat.txt
+[last_6_messages] Turn-12 answer: Please call the office. | recalled=N | messages_sent_turn12=8
+[full_history] Turn-12 answer: Your child is in **class 9**. | recalled=Y | messages_sent_turn12=24
+Saved memory_comparison.csv
+[tool=Y] What is the total fee for Python Foundation for 2 months with 1 sibling enrolled? -> The total fee for Python Foundation for 2 months with 1 sibling enrolled is Rs 10,800.
+[tool=Y] Calculate the fee for Data Science Bootcamp for 4 months with 1 sibling enrolled. -> The total fee for the Data Science Bootcamp for 4 months with 1 sibling enrolled is Rs 23,800.
+[tool=Y] How much will GenAI & LangChain Lab cost for 3 months with 0 siblings enrolled? -> The GenAI & LangChain Lab for 3 months with 0 siblings enrolled will cost Rs 21,090.
+[tool=N] What are the morning batch timings? -> The morning batch runs from **7:30 AM to 9:30 AM (Mon–Fri)**.
+[tool=N] How long is the Python Foundation course? -> The Python Foundation course at Apex Horizon Academy is 8 weeks long.
+[tool=N] Does the evening batch run on Saturdays? -> Yes, the evening batch runs on Saturdays. It operates from 6:30 PM to 8:30 PM, Monday through Saturday.
+Saved tool_chat_log.csv

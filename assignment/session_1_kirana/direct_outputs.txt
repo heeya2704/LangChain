@@ -1,0 +1,54 @@
+--- Product 1: Narmada Sharbati Atta ---
+PROMPT:
+Write a crisp shelf description of about 20 words for this Indian kirana store product:
+Product: Narmada Sharbati Atta
+Price: Rs 245
+Pack Size: 5 kg
+Return only the shelf description.
+
+REPLY (20 words):
+Narmada Sharbati Atta – 5 kg, Rs 245. Premium wheat flour, ideal for Indian breads, sweets, and daily kitchen cooking.
+
+--- Product 2: Kaveri Cold-Pressed Groundnut Oil ---
+PROMPT:
+Write a crisp shelf description of about 20 words for this Indian kirana store product:
+Product: Kaveri Cold-Pressed Groundnut Oil
+Price: Rs 290
+Pack Size: 1 litre
+Return only the shelf description.
+
+REPLY (21 words):
+Pure Kaveri Cold-Pressed Groundnut Oil – 1L, ₹290. Fresh, aromatic, healthy cooking, no additives, ideal for Indian cuisine, for every kitchen.
+
+--- Product 3: Deccan Heritage Poha ---
+PROMPT:
+Write a crisp shelf description of about 20 words for this Indian kirana store product:
+Product: Deccan Heritage Poha
+Price: Rs 64
+Pack Size: 500 g
+Return only the shelf description.
+
+REPLY (21 words):
+Deccan Heritage Poha – Authentic, ready-to-cook breakfast. 500g pack, Rs 64. Enjoy a quick start with aromatic spices and grains today.
+
+--- Product 4: Vindhya Forest Wild Honey ---
+PROMPT:
+Write a crisp shelf description of about 20 words for this Indian kirana store product:
+Product: Vindhya Forest Wild Honey
+Price: Rs 320
+Pack Size: 250 g
+Return only the shelf description.
+
+REPLY (21 words):
+Pure Vindhya Forest Wild Honey – 250g, Rs 320. Sweet, natural, antioxidant-rich, perfect for tea, desserts, and health, and immunity boost.
+
+--- Product 5: Satpura Spiced Masala Chai ---
+PROMPT:
+Write a crisp shelf description of about 20 words for this Indian kirana store product:
+Product: Satpura Spiced Masala Chai
+Price: Rs 155
+Pack Size: 250 g
+Return only the shelf description.
+
+REPLY (21 words):
+Satpura Spiced Masala Chai – aromatic blend of tea, spices, and warmth. 250g pack, Rs 155. Enjoy a comforting cup anytime.

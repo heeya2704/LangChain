@@ -1,0 +1,28 @@
+=== session_3_coaching_explorer/make_coaching_data.py ===
+Saved 150 rows to C:\Users\heeya\OneDrive\Documents\TOPS\LangChain\streamlit_assignment\session_3_coaching_explorer\coaching_marks.csv
+Saved 5-row wrong file to C:\Users\heeya\OneDrive\Documents\TOPS\LangChain\streamlit_assignment\session_3_coaching_explorer\wrong_file.csv
+
+=== session_4_society_dashboard/make_society_power.py ===
+Saved 96 rows to C:\Users\heeya\OneDrive\Documents\TOPS\LangChain\streamlit_assignment\session_4_society_dashboard\society_power.csv
+
+=== session_5_6_two_wheeler_price_app/train_model.py ===
+Test MAE: Rs 4,542.56
+Test R2:  0.9592
+Saved model to C:\Users\heeya\OneDrive\Documents\TOPS\LangChain\streamlit_assignment\session_5_6_two_wheeler_price_app\two_wheeler_model.pkl
+
+=== session_7_gym_churn_app/train_gym_model.py ===
+Saved 600 rows to C:\Users\heeya\OneDrive\Documents\TOPS\LangChain\streamlit_assignment\session_7_gym_churn_app\gym_members.csv
+Churn Precision: 0.6579
+Churn Recall:    0.6757
+Churn F1-Score:  0.6667
+Confusion Matrix:
+ [[70 13]
+ [12 25]]
+Saved model to C:\Users\heeya\OneDrive\Documents\TOPS\LangChain\streamlit_assignment\session_7_gym_churn_app\gym_churn_model.joblib
+
+=== session_7_gym_churn_app/run_tests.py ===
+High-risk (0 visits/wk, 1 month active) churn probability:  0.9307
+Low-risk  (6 visits/wk, 24 months active) churn probability: 0.0259
+All gym churn model assertions PASSED.
+
+Two-wheeler checks PASSED: Check1=110600 (100k-125k), Check2=65000 (55k-75k)

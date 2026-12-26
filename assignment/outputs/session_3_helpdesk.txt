@@ -1,0 +1,10 @@
+Saved helpdesk_first_run.txt
+Saved helpdesk_v1_log.csv
+Saved helpdesk_edge_tests.txt
+Saved helpdesk_v2_log.csv
+
+=== Session 3 - Task 1: v1 vs v2 Comparison ===
+Version    | Answers > 40 words   | Marked Y (out of 10)
+--------------------------------------------------------
+v1         | 0                    | 10                  
+v2         | 0                    | 10
