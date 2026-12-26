@@ -1,0 +1,15 @@
+=== Section D (Corrected) — QuickBite Order-Tracking Assistant ===
+Known sample IDs: #101, #102, #103, #104. Type 'quit' to exit.
+
+User: Assistant: Your order #101 is currently preparing. It should be ready for pickup/delivery shortly. Let me know if you need anything else!
+
+User: Assistant: Order #102 is **out for delivery**. It should arrive shortly—just keep an eye on the app for the exact ETA. Let me know if you need anything else!
+
+User: Assistant: It’s still **out for delivery**—not yet delivered. Let me know if you need an ETA or anything else.
+
+User: Assistant: I’m sorry, but I couldn’t find any record for order #999.  
+Please double‑check the number or contact our support team for assistance.
+
+User: 
+=== Session Summary ===
+Unique valid order IDs queried: 2 (['#101', '#102'])

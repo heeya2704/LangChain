@@ -1,0 +1,14 @@
+=== Section B - Task 3: LLM Dish Description Generator ===
+Prompt sent:
+You are a culinary copywriter for a food delivery platform.
+Dish Name: Paneer Tikka Masala
+Cuisine Type: North Indian
+Target Length: Medium (3-4 rich sentences (about 40-60 words))
+
+Instruction: Write an appetising, sensory-rich, customer-facing promotional description for this dish to appear on a food delivery menu. Highlight aroma, texture, and key flavours without inventing false discounts.
+
+Generated Description (len=338 chars):
+Smoky paneer cubes mingle in a silky tomato‑based gravy, the aroma of roasted cumin and fresh cilantro filling the air. Each bite offers tender, char‑kissed paneer that melts into the rich sauce, while garam masala and a splash of cream deepen the flavor. This North Indian classic delivers aromatic, comforting delight in every spoonful.
+
+Regenerated Description (len=366 chars):
+Succulent cubes of paneer, marinated in spices and grilled to perfection, mingle with a velvety tomato‑based gravy that carries hints of cumin, coriander and a whisper of smoked paprika. The aroma of garam masala rises, inviting you to savor each bite. Creamy, tangy sauce coats the paneer, delivering warmth, tenderness and a subtle heat that lingers on the palate.

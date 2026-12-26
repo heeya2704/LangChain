@@ -1,0 +1,9 @@
+=== Section B - Task 2: Flask REST API (/predict) Verification ===
+
+Test 1 (Valid Payload): POST /predict {"distance_km": 6.5, "num_items": 3, "rain_flag": 1}
+HTTP Status: 200
+Response JSON: {"predicted_delivery_time_min":40.7}
+
+Test 2 (Incomplete Payload): POST /predict {"distance_km": 6.5}
+HTTP Status: 400
+Response JSON: {"error":"Missing required field(s): num_items, rain_flag","missing_fields":["num_items","rain_flag"]}

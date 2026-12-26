@@ -1,0 +1,3 @@
+# Section D — 3–4 Line Debug & Improvement Note
+
+The AI's original code imported a non-existent `ConversationalChain` class, misconfigured `ConversationBufferMemory(memory_key="chat_history")` without `{history}` in the `PromptTemplate` (raising `ValueError` and losing turn context), crashed with `KeyError` on unknown order IDs, counted duplicate IDs in a list, and failed to strip whitespace on `'quit'`. I fixed the import to `ConversationChain` from `langchain_classic.chains`, aligned `memory_key="history"` with `{history}` in the template, added safe regex + `.get()` order-lookup handling, tracked unique valid IDs in a `set`, and normalized `'quit'` and empty input handling.

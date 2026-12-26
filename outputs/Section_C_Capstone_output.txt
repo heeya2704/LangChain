@@ -1,0 +1,15 @@
+=== Section C — QuickBite AI Capstone Verification ===
+Sidebar Profile -> Address: '42 MG Road, Indiranagar' | Dietary Preference: 'Vegetarian'
+Loaded 12 items from menu_items.json
+
+User: Suggest an Italian vegetarian dish for dinner.
+Menu Search Top-3: ['Margherita Wood-Fired Pizza', 'Penne Arrabbiata']
+QuickBite AI: Based on your Vegetarian preference, I recommend **Margherita Wood‑Fired Pizza** (Italian, Rs 310) or **Penne Arrabbiata** (Italian, Rs 265). Both are 100 % vegetarian. Would you like me to estimate the delivery time to your saved address?
+
+User: How long will 3 items take from 6.5 km away in rainy weather?
+QuickBite AI (with get_delivery_estimate tool): Your 3‑item order from 6.5 km away in rainy weather has an estimated delivery time of **40.7 minutes** to your saved address.
+
+User: Remind me of my delivery address and dietary preference.
+QuickBite AI: Your saved delivery address is **42 MG Road, Indiranagar** and your dietary preference is **Vegetarian**.
+
+Clear Chat verified -> memory buffer empty: True

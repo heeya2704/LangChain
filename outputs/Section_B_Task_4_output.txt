@@ -1,0 +1,58 @@
+=== Section B - Task 4: QuickBite LangChain Memory Assistant ===
+Type 'exit' to finish and view turn count + full memory buffer.
+
+User: QuickBite: Got it! Your order will be delivered to 42 MG Road, Indiranagar, Bengaluru. What would you like to order today?
+
+User: QuickBite: Sure thing! I’ve noted you’re a strictly vegetarian and prefer mildly spiced dishes. What would you like to order today?
+
+User: QuickBite: Sure thing! Here are two vegetarian, mildly‑spiced dinner options that should hit the spot:
+
+| Dish | Description |
+|------|-------------|
+| **Paneer Tikka Masala (Low‑Heat)** | Tender paneer cubes in a creamy tomato‑based sauce, lightly seasoned with cumin and coriander. |
+| **Vegetable Biryani (Mild)** | Fragrant basmati rice cooked with seasonal veggies, saffron, and a gentle blend of spices—served with cool raita. |
+
+Both dishes are vegetarian and keep the heat low, just as you requested. Let me know which one(s) you’d like to add to your order!
+
+User: QuickBite: Your order will be freshly prepared by our chefs using only vegetarian ingredients and a gentle blend of spices to keep it mild. Once ready, it will be delivered straight to **42 MG Road, Indiranagar, Bengaluru**.  
+
+Which of the two dishes would you like to add to your order—Paneer Tikka Masala or Vegetable Biryani? Let me know and I’ll lock it in for you!
+
+User: QuickBite: We accept all major cards (Visa, MasterCard, American Express), UPI, net‑banking, and QuickBite Wallet. If you’d like, we can also offer cash‑on‑delivery for your convenience.
+
+Just to recap:  
+- **Delivery address:** 42 MG Road, Indiranagar, Bengaluru  
+- **Dietary preference:** Strictly vegetarian, mildly spiced  
+
+Let me know which payment option you’d like to use, and we’ll finalize your order!
+
+User: 
+=== Session Summary ===
+Total turns completed: 5
+
+=== Full Memory Buffer Dump ===
+Human: My delivery address is 42 MG Road, Indiranagar, Bengaluru.
+AI: Got it! Your order will be delivered to 42 MG Road, Indiranagar, Bengaluru. What would you like to order today?
+Human: I am strictly vegetarian and prefer mildly spiced dishes.
+AI: Sure thing! I’ve noted you’re a strictly vegetarian and prefer mildly spiced dishes. What would you like to order today?
+Human: Can you recommend two dinner dishes for me?
+AI: Sure thing! Here are two vegetarian, mildly‑spiced dinner options that should hit the spot:
+
+| Dish | Description |
+|------|-------------|
+| **Paneer Tikka Masala (Low‑Heat)** | Tender paneer cubes in a creamy tomato‑based sauce, lightly seasoned with cumin and coriander. |
+| **Vegetable Biryani (Mild)** | Fragrant basmati rice cooked with seasonal veggies, saffron, and a gentle blend of spices—served with cool raita. |
+
+Both dishes are vegetarian and keep the heat low, just as you requested. Let me know which one(s) you’d like to add to your order!
+Human: Great, how will my order be prepared and where will it be delivered?
+AI: Your order will be freshly prepared by our chefs using only vegetarian ingredients and a gentle blend of spices to keep it mild. Once ready, it will be delivered straight to **42 MG Road, Indiranagar, Bengaluru**.  
+
+Which of the two dishes would you like to add to your order—Paneer Tikka Masala or Vegetable Biryani? Let me know and I’ll lock it in for you!
+Human: What payment methods do you accept, and can you remind me of my saved address and diet?
+AI: We accept all major cards (Visa, MasterCard, American Express), UPI, net‑banking, and QuickBite Wallet. If you’d like, we can also offer cash‑on‑delivery for your convenience.
+
+Just to recap:  
+- **Delivery address:** 42 MG Road, Indiranagar, Bengaluru  
+- **Dietary preference:** Strictly vegetarian, mildly spiced  
+
+Let me know which payment option you’d like to use, and we’ll finalize your order!

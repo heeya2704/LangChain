@@ -1,0 +1,10 @@
+=== Section B - Task 1: Save & Load a Delivery Time Predictor ===
+
+Dataset shape: (120, 4) | Train: 96 | Test: 24
+Test RMSE: 2.2661 minutes
+Saved trained model to 'delivery_model.joblib' (0.91 KB)
+
+Sample input: {'distance_km': 6.5, 'num_items': 3, 'rain_flag': 1}
+Original model prediction: 40.715145 min
+Reloaded model prediction: 40.715145 min
+Verification Result: PASS (Reloaded model output matches original output)
